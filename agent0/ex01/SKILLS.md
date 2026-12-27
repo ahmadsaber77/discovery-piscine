@@ -89,3 +89,5 @@ It is particularly effective because it presents the central debate directly, at
 The first prompt generated a general and informative headline, while the second prompt produced a more engaging title by applying my journalist persona and professional writing style. This demonstrates how role and style instructions can make AI-generated content more focused and suitable for a specific publication.
 
 The third prompt generated five different editorial angles and explained why each title works. I found this approach particularly useful because it provides multiple choices and helps evaluate headlines based on their ability to attract readers and communicate the central story.
+
+To improve the results, I would make the first prompt more specific by including the central debate between AI-assisted learning and independent programming skills. I would also ask the third prompt to generate more diverse and less generic headlines, with each option focusing on a different editorial angle.
