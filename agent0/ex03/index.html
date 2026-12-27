@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>AI‑Driven Code Tutor Enters University Classrooms, Prompting a Fresh Debate on Learning Fundamentals</p>
+            <br>
+            <p>A new artificial intelligence tool that walks students through code line by line is already being tested in university programming courses. Early feedback from students suggests the system makes tangled concepts more approachable, while a growing chorus of educators warns against over‑reliance on automated assistance.</p>
+            <br>
+            <p>The tool’s core functions include step‑by‑step code explanations, error identification, and suggestions for improvement. In trials, several students reported that the AI helped them grasp difficult programming topics more easily, turning abstract logic into tangible, incremental insights.</p>
+            <br>
+            <p>Opponents of the technology argue that true mastery comes from wrestling with fundamentals unaided. They contend that reliance on an AI assistant could short‑circuit the deep problem‑solving skills that traditional coding education aims to develop.</p>
+            <br>
+            <p>The conversation reflects a broader, accelerating debate about the role of artificial intelligence in higher education. As institutions grapple with integrating cutting‑edge tools, the balance between technological aid and foundational learning remains unsettled.</p>
+            <br>
+            <p>Illustrative quote: “If students can see exactly why a piece of code fails and how to fix it, they’re more likely to internalize the underlying concepts—but we must ensure they still learn to think independently.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>AI‑Powered Code Whisperer Arrives, Faculty Raises an Eyebrow</p>
+            <br>
+            <p>A new artificial intelligence tool has been rolled out to assist university students with the notoriously opaque world of programming. The software claims it can walk users through code line by line, point out mistakes, and even suggest ways to make the code look nicer. Early adopters among the student body appear to think it actually makes the subject less incomprehensible.</p>
+            <br>
+            <p>The tool’s capabilities are described in the most straightforward terms: step‑by‑step explanations, error identification, and improvement suggestions. In testing, several students reported that the AI helped them grasp difficult topics more easily, implying that the learning curve may have been marginally flattened.</p>
+            <br>
+            <p>Not everyone shares the enthusiasm. A contingent of educators has voiced the opinion that programming fundamentals belong in the hands of the learner, not the algorithm. Their argument rests on the belief that reliance on an external intelligence could erode the development of core problem‑solving skills.</p>
+            <br>
+            <p>The conversation surrounding AI’s place in the classroom is, unsurprisingly, gaining momentum. As the debate expands, both sides continue to exchange polite, data‑free observations about the future of education and the role of machines in it.</p>
+            <br>
+            <p>Illustrative quote: “If the AI can debug my code, maybe I can finally graduate.”</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>

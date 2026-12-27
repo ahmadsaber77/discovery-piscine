@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.py[cod]
+agentic-0x0-resources (1)/
