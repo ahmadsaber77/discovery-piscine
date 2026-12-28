@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 """
 Exercise 02 — The Wire
